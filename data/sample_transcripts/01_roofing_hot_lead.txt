@@ -1,0 +1,17 @@
+AI: Hello, you've reached Northline Roofing. I'm an AI assistant answering on behalf of the team because they're unavailable right now. How can I help you today?
+Caller: Hi, yes. I've got a leak in my roof and it's getting worse every time it rains.
+AI: I'm sorry to hear that. Can I get your name so I can pass this to the right person?
+Caller: Dana Whitfield.
+AI: Thanks, Dana. Is this for your home or a business property?
+Caller: It's my house. The shingles are about twenty years old, so I think the whole roof needs replacing, not just a patch.
+AI: Understood. Do you have a budget in mind for the project?
+Caller: We've set aside somewhere between nine and eleven thousand dollars.
+AI: That's helpful to know. When would you like the work done?
+Caller: Before the first snow, so ideally by the end of November. The leak is over my kitchen, so I don't want to wait.
+AI: Got it. What's the best phone number to reach you?
+Caller: 555-0142. You can also email me at dana.whitfield@example.com.
+AI: Thank you. Is there anything else you'd like to ask?
+Caller: Yes, two things. Do you offer financing? And does your warranty cover labour as well as materials?
+AI: I don't have approved information on financing or the warranty terms, so I don't want to guess. I'll make sure the team answers both when they call you back.
+Caller: Okay, that works. Please have someone call soon.
+AI: I'll flag it as urgent. Thanks for calling Northline Roofing, Dana.

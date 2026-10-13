@@ -1,0 +1,9 @@
+AI: Hello, you've reached Northline Roofing. I'm an AI assistant answering on behalf of the team because they're unavailable right now. How can I help you today?
+Caller: Oh. Hi. I was just wondering what kind of work you do.
+AI: We handle residential roof repair and replacement. Is there something specific you're looking into?
+Caller: Not really, just looking around. Maybe sometime.
+AI: No problem. May I ask your name?
+Caller: I'd rather not say right now.
+AI: That's fine. If you'd like someone to follow up, I can take a phone number or email, but it's optional.
+Caller: No, that's okay. I'll probably call back.
+AI: Understood. Thanks for calling Northline Roofing.

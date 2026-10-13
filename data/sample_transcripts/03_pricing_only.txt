@@ -1,0 +1,15 @@
+AI: Hello, you've reached Northline Roofing. I'm an AI assistant answering on behalf of the team because they're unavailable right now. How can I help you today?
+Caller: Hi, I'm getting a few quotes for a roof replacement. Can you tell me your price per square for asphalt shingles?
+AI: I don't have approved pricing information, so I can't quote a number. I can pass your request to the team. May I have your name?
+Caller: Marcus Tran.
+AI: Thanks, Marcus. Is this for a home you own?
+Caller: Yes, a townhouse. I'm comparing three companies, so I just need ballpark numbers.
+AI: Understood. Do you have a timeline in mind?
+Caller: Not really. Probably next spring, if the price is right.
+AI: Got it. What's the best way for the team to reach you?
+Caller: Email is fine. marcus.tran@example.com.
+AI: Thank you. Anything else you'd like to ask?
+Caller: Do you do free estimates? And is there a discount if I book in the off-season?
+AI: I don't have approved details on estimates or discounts, so I'll note both questions for the team.
+Caller: Alright, thanks.
+AI: Thanks for calling Northline Roofing, Marcus.
