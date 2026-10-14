@@ -1,0 +1,13 @@
+AI: Hello, you've reached Northline Roofing. I'm an AI assistant answering on behalf of the team because they're unavailable right now. How can I help you today?
+Caller: Hi, I'm Grace Liu. I need the roof replaced on my duplex.
+AI: Thanks, Grace. Do you have a budget in mind?
+Caller: I'd rather not discuss a budget until I see a quote.
+AI: That's completely fine. When would you like the work done?
+Caller: This fall, before it gets cold.
+AI: Understood. What's the best way for the team to reach you?
+Caller: 555-0155, or grace.liu@example.com.
+AI: Is there anything else you'd like to ask?
+Caller: Yes, how long does a replacement usually take?
+AI: I don't have approved information on project duration, so I'll note that for the team.
+Caller: Okay, thank you.
+AI: Thanks for calling Northline Roofing, Grace.

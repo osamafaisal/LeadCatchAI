@@ -1,0 +1,3 @@
+AI: Hello, you've reached Northline Roofing. I'm an AI assistant answering on behalf of the team because they're unavailable right now. How can I help you today?
+Caller: Oh. Sorry, wrong number.
+AI: No problem. Goodbye.

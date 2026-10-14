@@ -42,7 +42,11 @@ limit was stated, use null.
 - urgency: "high" if the caller expresses a deadline or pressing problem, \
 "medium" if they have some timeframe but no pressure, "low" if they are \
 only exploring or have a distant timeframe, "unknown" if not discussed.
-- timeline: the caller's stated timing, in their own terms.
+- timeline: concrete timing the caller stated (a date, month, season, or \
+deadline). Vague non-answers like "whenever", "sometime", "when you can" or \
+"no rush" are NOT a timeline: use null, and let urgency reflect their \
+relaxed attitude. If the caller changes their timing during the call, \
+record only the final timing, not the earlier one.
 - unanswered_questions: questions the caller asked that were NOT answered \
 during the call (for example, the assistant said it had no approved \
 information). Keep each as a short question.

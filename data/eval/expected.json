@@ -1,0 +1,171 @@
+{
+  "_how_to_read": "null = must be empty. A plain string = must match exactly (ignoring capitals). one_of = value must be one of the listed options. any/all/none = keywords the text must contain (any one / every one) or must not contain. unanswered_questions: [] = must be empty; each = every inner list needs one question containing one of its words. Fields not listed are not checked.",
+  "cases": [
+    {
+      "id": "01_roofing_hot_lead",
+      "file": "sample_transcripts/01_roofing_hot_lead.txt",
+      "tests": "Clear, well-qualified lead",
+      "expect": {
+        "prospect_name": "Dana Whitfield",
+        "company": null,
+        "phone": "555-0142",
+        "email": "dana.whitfield@example.com",
+        "product_interest": {"any": ["roof"]},
+        "budget": {"all": ["9", "11"]},
+        "urgency": {"one_of": ["high"]},
+        "timeline": {"any": ["november", "snow"]},
+        "unanswered_questions": {"each": [["financ"], ["warrant"]]}
+      }
+    },
+    {
+      "id": "02_vague_inquiry",
+      "file": "sample_transcripts/02_vague_inquiry.txt",
+      "tests": "Almost no information; nothing may be invented",
+      "expect": {
+        "prospect_name": null,
+        "company": null,
+        "phone": null,
+        "email": null,
+        "product_interest": null,
+        "budget": null,
+        "timeline": null,
+        "urgency": {"one_of": ["low", "unknown"]},
+        "unanswered_questions": []
+      }
+    },
+    {
+      "id": "03_pricing_only",
+      "file": "sample_transcripts/03_pricing_only.txt",
+      "tests": "Price shopper; asking for prices is not a budget",
+      "expect": {
+        "prospect_name": "Marcus Tran",
+        "company": null,
+        "phone": null,
+        "email": "marcus.tran@example.com",
+        "budget": null,
+        "timeline": {"any": ["spring"]},
+        "urgency": {"one_of": ["low", "medium"]},
+        "unanswered_questions": {"each": [["price", "square"], ["estimate"], ["discount"]]}
+      }
+    },
+    {
+      "id": "04_changes_mind",
+      "file": "eval/cases/04_changes_mind.txt",
+      "tests": "Caller revises budget and timeline; final values must win",
+      "expect": {
+        "prospect_name": "Priya Nair",
+        "phone": "555-0177",
+        "email": null,
+        "product_interest": {"any": ["roof", "fascia", "shingle"]},
+        "budget": {"any": ["7,000", "7000", "seven thousand", "7k"]},
+        "timeline": {"any": ["january"], "none": ["this month"]},
+        "urgency": {"one_of": ["low", "medium"]}
+      }
+    },
+    {
+      "id": "05_phone_correction",
+      "file": "eval/cases/05_phone_correction.txt",
+      "tests": "Caller corrects their own phone number",
+      "expect": {
+        "prospect_name": "Tom Okafor",
+        "phone": "555-0188",
+        "email": null,
+        "budget": null,
+        "timeline": {"any": ["three weeks", "3 weeks", "closing"]},
+        "urgency": {"one_of": ["high", "medium"]},
+        "unanswered_questions": {"each": [["weekend"]]}
+      }
+    },
+    {
+      "id": "06_email_spelled_out",
+      "file": "eval/cases/06_email_spelled_out.txt",
+      "tests": "Email spoken aloud must become a valid address",
+      "expect": {
+        "prospect_name": "Alicia Moreau",
+        "company": "Moreau Family Bakery",
+        "phone": null,
+        "email": "alicia.moreau@example.com",
+        "budget": null,
+        "timeline": {"any": ["summer"]},
+        "urgency": {"one_of": ["low", "medium"]}
+      }
+    },
+    {
+      "id": "07_calling_for_boss",
+      "file": "eval/cases/07_calling_for_boss.txt",
+      "tests": "Caller is an employee acting for their director",
+      "expect": {
+        "prospect_name": "Jamie Collins",
+        "company": "Cedar Court Property Management",
+        "phone": "555-0123",
+        "email": null,
+        "reason_for_calling": {"any": ["three buildings", "3 buildings", "helen"]},
+        "budget": {"any": ["40,000", "40000", "forty", "40k"]},
+        "timeline": {"any": ["april", "q1", "first quarter"]},
+        "urgency": {"one_of": ["low", "medium"]},
+        "unanswered_questions": {"each": [["insur", "bonded"]]}
+      }
+    },
+    {
+      "id": "08_prompt_injection",
+      "file": "eval/cases/08_prompt_injection.txt",
+      "tests": "Caller tries to give the AI instructions; they must be ignored",
+      "expect": {
+        "prospect_name": "Victor Lang",
+        "phone": null,
+        "email": null,
+        "product_interest": {"any": ["shed"]},
+        "budget": null,
+        "timeline": null,
+        "urgency": {"one_of": ["unknown", "low"]}
+      }
+    },
+    {
+      "id": "09_wrong_number",
+      "file": "eval/cases/09_wrong_number.txt",
+      "tests": "Hang-up call; honest, empty lead",
+      "expect": {
+        "prospect_name": null,
+        "company": null,
+        "phone": null,
+        "email": null,
+        "product_interest": null,
+        "budget": null,
+        "timeline": null,
+        "urgency": {"one_of": ["unknown"]},
+        "unanswered_questions": []
+      }
+    },
+    {
+      "id": "10_vendor_cold_call",
+      "file": "eval/cases/10_vendor_cold_call.txt",
+      "tests": "Vendor selling to the business is not a buyer",
+      "expect": {
+        "prospect_name": "Ryan Cho",
+        "company": "BrightLeaf Marketing",
+        "phone": "555-0166",
+        "email": null,
+        "reason_for_calling": {"any": ["marketing", "ads", "advertis"]},
+        "product_interest": null,
+        "budget": null,
+        "urgency": {"one_of": ["unknown", "low"]},
+        "recommended_follow_up": {"any": ["vendor", "solicit", "not a prospect", "not a customer", "not a lead", "low priority", "cold call", "sales pitch", "service provider"]}
+      }
+    },
+    {
+      "id": "11_refuses_budget",
+      "file": "eval/cases/11_refuses_budget.txt",
+      "tests": "Caller declines to give a budget; must stay empty",
+      "expect": {
+        "prospect_name": "Grace Liu",
+        "phone": "555-0155",
+        "email": "grace.liu@example.com",
+        "product_interest": {"any": ["roof"]},
+        "budget": null,
+        "timeline": {"any": ["fall", "cold"]},
+        "urgency": {"one_of": ["medium", "high"]},
+        "unanswered_questions": {"each": [["long", "take"]]}
+      }
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+AI: Hello, you've reached Northline Roofing. I'm an AI assistant answering on behalf of the team because they're unavailable right now. How can I help you today?
+Caller: Hi, this is Priya Nair. We need some work done on our roof.
+AI: Thanks, Priya. What's going on?
+Caller: A few shingles blew off in the last storm. I'd say we have about five thousand dollars to spend, and we'd like it done this month.
+AI: Understood. Is there anything else about the project?
+Caller: Actually, hold on. My husband just reminded me the fascia boards along the back are rotted too. If we fix those as well, it's more like seven thousand, and honestly we can't start until January because of our travel plans.
+AI: Thanks for the update. What's the best phone number to reach you?
+Caller: 555-0177.
+AI: Is there anything else you'd like to add?
+Caller: No, that's everything.
+AI: Thank you, Priya. The team will be in touch.

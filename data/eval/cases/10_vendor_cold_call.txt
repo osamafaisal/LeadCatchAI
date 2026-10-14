@@ -1,0 +1,7 @@
+AI: Hello, you've reached Northline Roofing. I'm an AI assistant answering on behalf of the team because they're unavailable right now. How can I help you today?
+Caller: Hi, this is Ryan Cho from BrightLeaf Marketing. We run online ads for roofing companies, and I'd love to talk to the owner about our packages.
+AI: Thanks, Ryan. What's the best number for the team to reach you?
+Caller: 555-0166.
+AI: Is there anything else you'd like to add?
+Caller: No, just have them call me when they get a chance.
+AI: I'll pass that along. Thanks for calling.

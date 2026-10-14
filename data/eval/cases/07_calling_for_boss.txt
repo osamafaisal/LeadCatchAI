@@ -1,0 +1,13 @@
+AI: Hello, you've reached Northline Roofing. I'm an AI assistant answering on behalf of the team because they're unavailable right now. How can I help you today?
+Caller: Hi, I'm Jamie Collins, the office manager at Cedar Court Property Management. I'm calling on behalf of our director, Helen Park. She wants a quote to re-roof three of our buildings.
+AI: Thanks, Jamie. Is there a budget in mind for the project?
+Caller: Helen has roughly forty thousand dollars set aside.
+AI: And when would the work need to be finished?
+Caller: She'd like it finished before April.
+AI: Understood. What's the best phone number for the team to reach you?
+Caller: 555-0123.
+AI: Is there anything else you'd like to ask?
+Caller: Yes, are you insured and bonded for commercial work? Helen will want to know.
+AI: I don't have approved information on insurance or bonding, so I'll flag that question for the team.
+Caller: Great, thank you.
+AI: Thanks for calling Northline Roofing, Jamie.

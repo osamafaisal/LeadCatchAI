@@ -1,0 +1,13 @@
+AI: Hello, you've reached Northline Roofing. I'm an AI assistant answering on behalf of the team because they're unavailable right now. How can I help you today?
+Caller: Hi, I'm Tom Okafor. I'm buying a house and the closing is in three weeks. The home inspector flagged the roof, and I want a roofer to look at it.
+AI: Thanks, Tom. What's the best phone number to reach you?
+Caller: It's 555-0181. Sorry, no, 555-0188. My mistake.
+AI: Just to confirm, that's 555-0188?
+Caller: Yes, that's right.
+AI: Do you have a budget in mind?
+Caller: I won't know until I hear what's actually wrong with it.
+AI: That's fair. Is there anything else you'd like to ask?
+Caller: Yes, do you do inspections on weekends?
+AI: I don't have approved information about weekend scheduling, so I'll note that question for the team.
+Caller: Okay, thanks.
+AI: Thanks for calling Northline Roofing, Tom.
