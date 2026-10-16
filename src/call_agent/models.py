@@ -25,8 +25,9 @@ _PLACEHOLDERS = {
 }
 
 _TEXT_FIELDS = (
-    "prospect_name", "company", "phone", "email", "reason_for_calling",
-    "product_interest", "budget", "timeline", "recommended_follow_up",
+    "prospect_name", "company", "phone", "email", "location",
+    "reason_for_calling", "product_interest", "budget", "timeline",
+    "recommended_follow_up",
 )
 
 _EMAIL_PATTERN = re.compile(r"^[^@\s]+@[^@\s]+\.[^@\s]+$")
@@ -40,6 +41,7 @@ class Lead(BaseModel):
     company: str | None = None
     phone: str | None = None
     email: str | None = None
+    location: str | None = None  # where the work would be done
     reason_for_calling: str | None = None
     product_interest: str | None = None
     budget: str | None = None  # text, because people say "8 or 9 thousand"

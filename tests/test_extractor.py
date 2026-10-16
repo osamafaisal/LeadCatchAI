@@ -41,7 +41,7 @@ def test_empty_answer_gives_safe_empty_lead():
     lead = extract_lead("AI: hello", client=client, model="test-model")
     assert lead.prospect_name is None
     assert lead.urgency.value == "unknown"
-    assert len(lead.missing_fields()) == 10
+    assert len(lead.missing_fields()) == 11
 
 
 def test_placeholder_values_become_none():

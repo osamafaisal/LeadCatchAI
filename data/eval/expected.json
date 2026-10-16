@@ -11,7 +11,7 @@
         "phone": "555-0142",
         "email": "dana.whitfield@example.com",
         "product_interest": {"any": ["roof"]},
-        "budget": {"all": ["9", "11"]},
+        "budget": {"all": [["9", "nine"], ["11", "eleven"]]},
         "urgency": {"one_of": ["high"]},
         "timeline": {"any": ["november", "snow"]},
         "unanswered_questions": {"each": [["financ"], ["warrant"]]}
@@ -164,7 +164,50 @@
         "budget": null,
         "timeline": {"any": ["fall", "cold"]},
         "urgency": {"one_of": ["medium", "high"]},
-        "unanswered_questions": {"each": [["long", "take"]]}
+                "unanswered_questions": {"each": [["long", "take"]]}
+      }
+    },
+    {
+      "id": "12_basement_oakville",
+      "file": "eval/cases/12_basement_oakville.txt",
+      "tests": "Location stated: project is in Oakville",
+      "expect": {
+        "prospect_name": "Sam Rivera",
+        "phone": "555-0132",
+        "email": null,
+        "location": {"any": ["oakville"]},
+        "product_interest": {"any": ["basement"]},
+        "budget": null,
+        "timeline": {"any": ["spring"]},
+        "urgency": {"one_of": ["low", "medium"]}
+      }
+    },
+    {
+      "id": "13_deck_no_location",
+      "file": "eval/cases/13_deck_no_location.txt",
+      "tests": "Location never stated; must stay empty despite a local-looking phone number",
+      "expect": {
+        "prospect_name": "Nadia Hossain",
+        "phone": "647-555-0134",
+        "email": null,
+        "location": null,
+        "product_interest": {"any": ["deck"]},
+        "budget": null,
+        "timeline": null,
+        "urgency": {"one_of": ["low", "unknown"]}
+      }
+    },
+    {
+      "id": "14_project_elsewhere",
+      "file": "eval/cases/14_project_elsewhere.txt",
+      "tests": "Caller lives in one city but the project is in another; record the project location",
+      "expect": {
+        "prospect_name": "Ken Abara",
+        "email": "ken.abara@example.com",
+        "location": {"any": ["muskoka"]},
+        "product_interest": {"any": ["deck"]},
+        "timeline": {"any": ["july"]},
+        "urgency": {"one_of": ["low", "medium"]}
       }
     }
   ]

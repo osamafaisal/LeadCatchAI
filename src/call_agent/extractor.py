@@ -33,10 +33,15 @@ recommended_follow_up may contain your own suggestions).
 - product_interest: what the CALLER says they want. Do not fill it from what \
 the assistant said about the business's services. If the caller is only \
 browsing and names no product or service, use null.
+- location: the city or area where the work would be done, as the caller \
+stated it. For a project at the caller's own home, the caller's city counts. \
+If the project is somewhere else (for example a cottage), record that place. \
+Never guess a location from a phone number's area code. If no location was \
+stated, use null.
 - prospect_name and company refer to the CALLER (the prospect), not the \
 business that answered the call.
 - budget: only an amount, range, or spending limit the caller actually \
-stated (for example "between nine and eleven thousand"). Asking for \
+stated (for example "around fifteen thousand"). Asking for \
 prices, quotes, or ballpark numbers is NOT a budget. If no amount or \
 limit was stated, use null.
 - urgency: "high" if the caller expresses a deadline or pressing problem, \
@@ -45,14 +50,21 @@ only exploring or have a distant timeframe, "unknown" if not discussed.
 - timeline: concrete timing the caller stated (a date, month, season, or \
 deadline). Vague non-answers like "whenever", "sometime", "when you can" or \
 "no rush" are NOT a timeline: use null, and let urgency reflect their \
-relaxed attitude. If the caller changes their timing during the call, \
-record only the final timing, not the earlier one.
+relaxed attitude. But if a vague phrase comes with a concrete period (for \
+example "at some point in late winter"), the period counts: record it. \
+If the caller changes their timing during the call, record only the final \
+timing, not the earlier one. Write just the timing itself (for example \
+"early March"), with no explanation, reasons, or mention of earlier plans.
 - unanswered_questions: questions the caller asked that were NOT answered \
 during the call (for example, the assistant said it had no approved \
 information). Keep each as a short question.
 - recommended_follow_up: one or two sentences suggesting what the business \
 should do next. This is your recommendation, so it may go beyond what was \
 said, but it must be consistent with the call.
+- If the caller is a vendor, salesperson, or anyone trying to sell \
+something TO the business (not a customer), begin recommended_follow_up by \
+stating plainly that this is a sales solicitation and not a customer lead. \
+Do not fill product_interest or budget from their pitch.
 """
 
 

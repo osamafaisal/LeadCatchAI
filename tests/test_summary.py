@@ -74,3 +74,12 @@ def test_missing_details_line_lists_budget():
 def test_unknown_urgency_label():
     summary = format_summary(Lead(urgency="unknown"))
     assert "Unknown (not discussed)" in summary
+
+def test_location_is_shown_when_known():
+    summary = format_summary(Lead(location="Oakville"))
+    assert "Location:           Oakville" in summary
+
+
+def test_location_missing_is_marked_not_discussed():
+    summary = format_summary(Lead())
+    assert "Location:           Not discussed" in summary

@@ -116,3 +116,9 @@ def test_real_expected_file_is_consistent():
 def test_inspection_assessment_is_not_flagged_as_commentary():
     # "inspection/assessment" contains the letters "n/a" but is real data
     assert ev.check_commentary(Lead(product_interest="Roof inspection/assessment")) == []
+
+def test_all_rule_accepts_alternatives_such_as_digits_or_words():
+    rule = {"all": [["9", "nine"], ["11", "eleven"]]}
+    assert status("budget", rule, "Between $9,000 and $11,000") == "pass"
+    assert status("budget", rule, "Between nine and eleven thousand dollars") == "pass"
+    assert status("budget", rule, "About nine thousand") == "wrong"

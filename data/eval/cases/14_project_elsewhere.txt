@@ -1,0 +1,11 @@
+AI: Hello, you've reached A-10 Contracting. I'm an AI assistant answering on behalf of the team because they're unavailable right now. How can I help you today?
+Caller: Hi, this is Ken Abara. I live in Burlington, but the job is at our cottage up in Muskoka. The deck there is rotting and needs to be replaced.
+AI: Thanks, Ken. Do you have a timeline in mind?
+Caller: I'd like it finished before July.
+AI: Understood. What's the best way for the team to reach you?
+Caller: Email is best, ken.abara@example.com.
+AI: Is there anything else you'd like to ask?
+Caller: Do you work that far north?
+AI: I don't have approved information on that, so I'll note the question for the team to confirm.
+Caller: Okay, thanks.
+AI: Thanks for calling A-10 Contracting, Ken.

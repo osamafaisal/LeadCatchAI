@@ -23,7 +23,7 @@ EXPECTED_PATH = DATA_DIR / "eval" / "expected.json"
 
 # Data fields should hold facts, not notes like "not specified".
 COMMENTARY_FIELDS = (
-    "prospect_name", "company", "phone", "email",
+    "prospect_name", "company", "phone", "email", "location",
     "product_interest", "budget", "timeline",
 )
 COMMENTARY_PHRASES = (
@@ -121,9 +121,10 @@ def check_field(field_name: str, rule, value) -> Check:
             return Check(field_name, "wrong",
                          f"expected one of {rule['any']} in {text!r}")
         for keyword in rule.get("all", []):
-            if keyword.lower() not in low:
+            options = [keyword] if isinstance(keyword, str) else keyword
+            if not any(option.lower() in low for option in options):
                 return Check(field_name, "wrong",
-                             f"expected {keyword!r} in {text!r}")
+                             f"expected one of {options} in {text!r}")
         for keyword in rule.get("none", []):
             if keyword.lower() in low:
                 return Check(field_name, "wrong",

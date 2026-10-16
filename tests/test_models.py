@@ -10,6 +10,7 @@ def test_full_lead_is_accepted():
         company="Maple Ridge Dental",
         phone="555-0142",
         email="jordan@example.com",
+        location="Oakville, Ontario",
         reason_for_calling="Wants a quote for office renovation",
         product_interest="Commercial renovation",
         budget="$8,000-$9,000",
@@ -26,7 +27,17 @@ def test_empty_lead_is_valid_and_everything_is_missing():
     lead = Lead()
     assert lead.urgency == Urgency.UNKNOWN
     assert lead.unanswered_questions == []
-    assert len(lead.missing_fields()) == 10
+    assert len(lead.missing_fields()) == 11
+
+def test_location_is_optional_and_placeholders_become_none():
+    assert Lead().location is None
+    assert Lead(location="N/A").location is None
+    assert Lead(location="  Oakville  ").location == "Oakville"
+
+
+def test_missing_fields_includes_location():
+    assert "location" in Lead(prospect_name="Dana").missing_fields()
+    assert "location" not in Lead(location="Oakville").missing_fields()
 
 
 def test_placeholder_text_becomes_none():

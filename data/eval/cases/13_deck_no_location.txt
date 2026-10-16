@@ -1,0 +1,9 @@
+AI: Hello, you've reached A-10 Contracting. I'm an AI assistant answering on behalf of the team because they're unavailable right now. How can I help you today?
+Caller: Hi, I'm Nadia Hossain. I'm looking to get a deck built in my backyard.
+AI: Thanks, Nadia. Do you have a timeline in mind?
+Caller: Not yet, I'm still thinking about the design.
+AI: No problem. What's the best phone number for the team to reach you?
+Caller: 647-555-0134.
+AI: Is there anything else you'd like to add?
+Caller: No, that's it for now.
+AI: Thanks for calling A-10 Contracting, Nadia.

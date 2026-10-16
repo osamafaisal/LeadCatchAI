@@ -51,6 +51,7 @@ def format_summary(lead: Lead) -> str:
         f"Prospect:           {_show(lead.prospect_name, NOT_PROVIDED)}",
         f"Company:            {_show(lead.company, NOT_PROVIDED)}",
         f"Contact:            {contact}",
+        f"Location:           {_show(lead.location)}",
         f"Reason for calling: {_show(lead.reason_for_calling)}",
         f"Interested in:      {_show(lead.product_interest)}",
         f"Budget:             {_show(lead.budget)}",
