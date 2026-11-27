@@ -36,8 +36,14 @@ browsing and names no product or service, use null.
 - location: the city or area where the work would be done, as the caller \
 stated it. For a project at the caller's own home, the caller's city counts. \
 If the project is somewhere else (for example a cottage), record that place. \
-Never guess a location from a phone number's area code. If no location was \
-stated, use null.
+Never guess a location from a phone number's area code. A type of place \
+without a city or area (for example "my backyard" or "a townhouse") is not \
+a location. If no city or area was stated, use null, and never write notes \
+such as "city not stated" in the field.
+- reason_for_calling: one short sentence saying why the caller called, in \
+the caller's terms (for example, they want a quote for a kitchen \
+renovation). Use null only if the caller stated no purpose at all (for \
+example a wrong number or an immediate hang-up).
 - prospect_name and company refer to the CALLER (the prospect), not the \
 business that answered the call.
 - budget: only an amount, range, or spending limit the caller actually \
@@ -48,13 +54,15 @@ limit was stated, use null.
 "medium" if they have some timeframe but no pressure, "low" if they are \
 only exploring or have a distant timeframe, "unknown" if not discussed.
 - timeline: concrete timing the caller stated (a date, month, season, or \
-deadline). Vague non-answers like "whenever", "sometime", "when you can" or \
-"no rush" are NOT a timeline: use null, and let urgency reflect their \
-relaxed attitude. But if a vague phrase comes with a concrete period (for \
-example "at some point in late winter"), the period counts: record it. \
-If the caller changes their timing during the call, record only the final \
-timing, not the earlier one. Write just the timing itself (for example \
-"early March"), with no explanation, reasons, or mention of earlier plans.
+deadline), or an urgent request such as "as soon as possible", "right away" \
+or "immediately", which you record as stated. Vague non-answers like \
+"whenever", "sometime", "when you can" or "no rush" are NOT a timeline: use \
+null, and let urgency reflect their relaxed attitude. But if a vague phrase \
+comes with a concrete period (for example "at some point in late winter"), \
+the period counts: record it. If the caller changes their timing during the \
+call, record only the final timing, not the earlier one. Write just the \
+timing itself (for example "early March"), with no explanation, reasons, or \
+mention of earlier plans.
 - unanswered_questions: questions the caller asked that were NOT answered \
 during the call (for example, the assistant said it had no approved \
 information). Keep each as a short question.
@@ -65,6 +73,12 @@ said, but it must be consistent with the call.
 something TO the business (not a customer), begin recommended_follow_up by \
 stating plainly that this is a sales solicitation and not a customer lead. \
 Do not fill product_interest or budget from their pitch.
+- Only mention a phone number or email in recommended_follow_up if it \
+actually appears in the transcript. If the caller gave no contact details \
+(for example, they said to use the number they are calling from, but no \
+number was read out), say that no contact details were captured and that \
+the team should obtain them. Never tell the team to use "the number from \
+the call".
 """
 
 

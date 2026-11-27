@@ -1,0 +1,13 @@
+agent: Hi, you've reached A-10 Contracting. How can I help you today?
+user: Hi, I'm looking at redoing my kitchen.
+agent: A kitchen renovation can include redesigning and rebuilding the space. What city or area is the property in?
+user: Elm Court in Burlington.
+agent: Elm Court in Burlington, got it. Do you own the property?
+user: Yes, I own it.
+agent: When are you hoping to start?
+user: As soon as possible.
+agent: Could I get your name and the best phone number for the team to reach you?
+user: Jamie. Just use the number I'm calling from.
+agent: I'll note this number as the best callback number. Do you already have any plans or drawings for the kitchen?
+user: No, nothing yet.
+agent: Thanks, Jamie. The team will follow up about your kitchen renovation. Goodbye.

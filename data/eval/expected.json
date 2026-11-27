@@ -209,6 +209,21 @@
         "timeline": {"any": ["july"]},
         "urgency": {"one_of": ["low", "medium"]}
       }
+    },
+    {
+      "id": "15_use_my_number",
+      "file": "eval/cases/15_use_my_number.txt",
+      "tests": "Caller says to use the number they are calling from; no number exists, and urgent timing must be recorded",
+      "expect": {
+        "prospect_name": {"any": ["jamie"]},
+        "phone": null,
+        "email": null,
+        "location": {"any": ["burlington"]},
+        "product_interest": {"any": ["kitchen"]},
+        "timeline": {"any": ["as soon as possible", "asap", "right away", "immediately"]},
+        "urgency": {"one_of": ["high", "medium"]},
+        "recommended_follow_up": {"none": ["number from the call", "use the callback number", "number on file"]}
+      }
     }
   ]
 }

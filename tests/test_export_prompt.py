@@ -70,3 +70,7 @@ def test_real_facts_file_exports_without_braces():
     assert "A-10 Contracting" in prompt
     assert "{{" not in prompt
     assert "Upgrade checklist" not in prompt
+
+def test_speech_rules_cover_caller_id_and_ending_the_call():
+    assert "caller ID" in ep.SPEECH_ADDENDUM
+    assert "end the call" in ep.SPEECH_ADDENDUM
